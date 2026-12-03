@@ -30,12 +30,21 @@ The app uses a token instead of your password. It can only **read** the specs; i
    - **Resource owner:** `cosy-club-spec` (not your own name)
    - **Expiration:** `No expiration`
    - **Repository access:** *Only select repositories* → `cosy-club`
-   - **Permissions** → **Repository permissions** → **Contents:** `Read-only`
+   - **Permissions:** tap **Add permissions** → **Contents**, and leave Access on `Read-only`. *Metadata* gets added by itself.
+
+   It should look like this. Check the selected repository says **cosy-club-spec/cosy-club**:
+
+   <img src="images/token-settings.png" alt="Token settings: name Obsidian, owner cosy-club-spec, no expiration, only the cosy-club repository, Contents and Metadata read-only" width="400">
 3. Tap **Generate token** and **copy it now**. GitHub only shows it once. Paste it into a note on your phone for the next few minutes.
 
 ## 4. Install Obsidian and make a vault
 
-Install **Obsidian** from the App Store or Google Play. It's free.
+Install **Obsidian** (free):
+
+- iPhone / iPad: [App Store](https://apps.apple.com/app/obsidian-connected-notes/id1557175442)
+- Android: [Google Play](https://play.google.com/store/apps/details?id=md.obsidian)
+
+It's made by Dynalist Inc. Check that before installing, as there are look-alike apps.
 
 ### iPhone / iPad
 1. Tap **Create new vault** and call it `Cosy Club`.
@@ -82,7 +91,7 @@ You should now see the **Cosy Club** folder. Tap it to open the home page. If Ob
 
 ## Staying up to date
 
-Nothing to do: the vault checks for updates when you open it and every 10 minutes while it's open. To check by hand, run **Git: Pull** from the command palette.
+Nothing to do: the vault checks for updates every time you open it, and every hour while it stays open. To check by hand, run **Git: Pull** from the command palette.
 
 **Please don't edit the notes.** Your copy is read-only. Edits on your phone can block updates. Spotted a mistake? Tell the person who invited you.
 
