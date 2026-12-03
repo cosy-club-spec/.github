@@ -102,23 +102,29 @@ You should now see the **Cosy Club** folder. Tap it to open the home page.
 
 ## Staying up to date
 
-Nothing to do: the vault checks for updates every time you open it, and every hour while it stays open. To check by hand, run **Git: Pull** from the command palette.
+The vault checks for updates **each time Obsidian starts**. To get the latest specs, close Obsidian fully (swipe it away) and open it again. Switching back to it from another app doesn't count. To check by hand, run **Git: Pull** from the command palette.
 
-**Please don't edit the notes.** Your copy is read-only. Edits on your phone can block updates. Spotted a mistake? Tell the person who invited you.
+## Look, don't change
 
-## Making it look nice
+Your copy is read-only. Changing anything on your phone can block the next update:
 
-*Coming soon.*
+- **Notes:** they open in reading mode and there's no edit button, on purpose.
+- **Views:** don't change the sort, columns or grouping on the drinks lists. Those changes save straight into the shared files.
+- **Settings:** leave Obsidian's settings, theme and plugins as they are.
+
+Spotted a mistake in a spec? Tell the person who invited you.
 
 ## Troubleshooting
 
 | Problem | Fix |
 |---|---|
+| Update failed: "would be overwritten", "conflict" or "merge" error | Something on your phone was changed. Open the command palette, run **Git: CAUTION: Discard all changes**, confirm, then close and reopen Obsidian. This puts every file back to the shared version; you lose nothing you need. |
+| Still stuck after discarding | Delete the vault (iPhone: **Files → On My iPhone → Obsidian → Cosy Club**) and repeat steps 4–8. Your token is kept on the phone, so step 3 isn't needed. |
 | "Authentication failed" | Your token was mistyped, has expired, or was deleted. Make a new one (step 3), then in **Settings → Git → Identity** update the `cosy-club-token` secret. |
 | "Git author name and email are not set" | Do step 8. |
-| Updates stopped, or a merge / conflict error | Usually caused by an edited note. Easiest fix: delete the vault and repeat steps 4–8. |
 | The clone crashed | Close Obsidian fully, delete the vault, and try steps 7–8 again on Wi-Fi. |
-| Folders show as plain folders with no home page | **Settings → Community plugins** → make sure **Folder notes** and **Git** are both on. |
+| Folders show as plain folders with no page | **Settings → Community plugins** → make sure **Folder notes** and **Git** are both on. |
+| A note opened in editing mode | Close it and open it again; notes open in reading mode. |
 
 ## On a computer
 
