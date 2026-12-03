@@ -85,7 +85,18 @@ Once it's saved, delete the token from wherever you pasted it.
    | Specify depth of clone | leave empty |
 4. Wait for **"Please restart Obsidian"**, then close the app fully (swipe it away) and open it again.
 
-You should now see the **Cosy Club** folder. Tap it to open the home page. If Obsidian asks whether to trust the plugins, tap **Trust**.
+If Obsidian asks whether to trust the plugins, tap **Trust**.
+
+## 8. Finish the Git settings
+
+The Git plugin won't download updates until it has an author name and email. Nothing is ever sent from your phone, so these can be anything.
+
+1. **Settings → Git → Identity**.
+2. **Repository author name:** `Staff`
+3. **Repository author email:** `staff@example.com`
+4. Open the command palette and run **Git: Pull**.
+
+You should now see the **Cosy Club** folder. Tap it to open the home page.
 
 ---
 
@@ -104,8 +115,9 @@ Nothing to do: the vault checks for updates every time you open it, and every ho
 | Problem | Fix |
 |---|---|
 | "Authentication failed" | Your token was mistyped, has expired, or was deleted. Make a new one (step 3), then in **Settings → Git → Identity** update the `cosy-club-token` secret. |
-| Updates stopped, or a merge / conflict error | Usually caused by an edited note. Easiest fix: delete the vault and repeat steps 4–7. |
-| The clone crashed | Close Obsidian fully, delete the vault, and try step 7 again on Wi-Fi. |
+| "Git author name and email are not set" | Do step 8. |
+| Updates stopped, or a merge / conflict error | Usually caused by an edited note. Easiest fix: delete the vault and repeat steps 4–8. |
+| The clone crashed | Close Obsidian fully, delete the vault, and try steps 7–8 again on Wi-Fi. |
 | Folders show as plain folders with no home page | **Settings → Community plugins** → make sure **Folder notes** and **Git** are both on. |
 
 ## On a computer
